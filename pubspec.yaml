@@ -87,3 +87,13 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+
+assets:
+  - assets/
+  - assets/fonts/
+
+fonts:
+  - family: Playwritter # Renamed for clarity to match the font file.
+    fonts:
+      - asset: assets/fonts/PlaywritterNZG.ttf
+        weight: 700
